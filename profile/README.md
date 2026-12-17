@@ -1,23 +1,107 @@
+<div align="center">
+
+<img src="./assets/cover.jpg" alt="TideSparrow — Open-Source Tools for Voice, Language, and AI Agents" width="100%" />
+
 # TideSparrow
 
-We build open-source tools for language practice, voice synthesis, and browser research.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=540&lines=Local-First+Open-Source+Tools;Neural+Voice+Synthesis+%26+Synced+Reading;Line-by-Line+Language+Shadowing;Visual+Browser+Research+Workflows;Cross-Platform+AI+Agent+Automation)](https://github.com/TideSparrow)
 
-## Text to Voice Studio
+**We build practical, local-first open-source software for voice synthesis, language learning, browser research, and AI agents.**
 
-[![Edge TTS](https://img.shields.io/badge/Edge%20TTS-310%2B%20Neural%20Voices-0F766E.svg?style=flat-square)](https://github.com/TideSparrow/TextToVoiceStudio) [![Download](https://img.shields.io/badge/Download-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android-2563EB.svg?style=flat-square)](https://github.com/TideSparrow/TextToVoiceStudio/releases/latest)
+[![Focus](https://img.shields.io/badge/Focus-Local--First%20·%20Open%20Source-0EA5E9?style=flat-square)](https://github.com/TideSparrow)
+[![Platforms](https://img.shields.io/badge/Platforms-macOS%20·%20Windows%20·%20Linux%20·%20Android%20·%20Chrome-0F766E?style=flat-square)](https://github.com/orgs/TideSparrow/repositories)
+[![Repositories](https://img.shields.io/badge/Explore-All%20Repositories-6366F1?style=flat-square&logo=github&logoColor=white)](https://github.com/orgs/TideSparrow/repositories)
 
-Free desktop text-to-voice studio and synced audio reader powered by Microsoft Edge Neural TTS (310+ voices, no API key). Select text in any app to summon the **Global Quick-Read Floating Orb**, or turn Markdown into MP3 audio, SRT/VTT subtitles, and offline click-to-jump web players—with built-in MCP server support.
+</div>
 
-[View repository](https://github.com/TideSparrow/TextToVoiceStudio) · [Download the latest release](https://github.com/TideSparrow/TextToVoiceStudio/releases/latest) for macOS, Windows, Linux, or Android.
+---
 
-## Shadowing English
+## 🚀 Featured Projects
 
-Practice English listening and speaking line by line with your own videos and subtitles.
+<div align="center">
 
-[Download the latest release](https://github.com/TideSparrow/shadowing-english/releases/latest) for Android, macOS, Windows, or Linux.
+| | |
+| :---: | :---: |
+| [![Text to Voice Studio](https://github-readme-stats.vercel.app/api/pin/?username=TideSparrow&repo=TextToVoiceStudio&hide_border=true&bg_color=00000000)](https://github.com/TideSparrow/TextToVoiceStudio) | [![Shadowing English](https://github-readme-stats.vercel.app/api/pin/?username=TideSparrow&repo=shadowing-english&hide_border=true&bg_color=00000000)](https://github.com/TideSparrow/shadowing-english) |
+| [![Tab Flow Map](https://github-readme-stats.vercel.app/api/pin/?username=TideSparrow&repo=TabFlowMap&hide_border=true&bg_color=00000000)](https://github.com/TideSparrow/TabFlowMap) | [![Computer Use for DSH](https://github-readme-stats.vercel.app/api/pin/?username=TideSparrow&repo=computer-use-dsh&hide_border=true&bg_color=00000000)](https://github.com/TideSparrow/computer-use-dsh) |
 
-## Tab Flow Map
+</div>
 
-See how your browser tabs connect and trace any research branch back to its source.
+---
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/tab-flow-map/jfadmhlfokdegphmiifpeibdkoagffng) · [Manual installation for Chrome and Edge](https://github.com/TideSparrow/TabFlowMap#install)
+## ✨ What We Build
+
+### 🎙️ [Text to Voice Studio](https://github.com/TideSparrow/TextToVoiceStudio)
+
+[![Stars](https://img.shields.io/github/stars/TideSparrow/TextToVoiceStudio?style=flat-square&color=0EA5E9)](https://github.com/TideSparrow/TextToVoiceStudio/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/TideSparrow/TextToVoiceStudio?style=flat-square&color=0F766E)](https://github.com/TideSparrow/TextToVoiceStudio/releases/latest)
+[![Platforms](https://img.shields.io/badge/Download-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android-2563EB?style=flat-square)](https://github.com/TideSparrow/TextToVoiceStudio/releases/latest)
+
+Free, lightweight desktop text-to-voice studio and synced audio reader powered by **Microsoft Edge Neural TTS (310+ voices, no API key required)**. Select text in any app to summon the **Global Quick-Read Floating Orb**, batch-convert Markdown into MP3 audio, SRT/VTT subtitles, and offline click-to-jump web players—with built-in **MCP server** support.
+
+→ [Download Latest Release](https://github.com/TideSparrow/TextToVoiceStudio/releases/latest) · [View Repository](https://github.com/TideSparrow/TextToVoiceStudio)
+
+---
+
+### 🎧 [Shadowing English](https://github.com/TideSparrow/shadowing-english)
+
+[![Stars](https://img.shields.io/github/stars/TideSparrow/shadowing-english?style=flat-square&color=0EA5E9)](https://github.com/TideSparrow/shadowing-english/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/TideSparrow/shadowing-english?style=flat-square&color=0F766E)](https://github.com/TideSparrow/shadowing-english/releases/latest)
+[![Platforms](https://img.shields.io/badge/Download-Android%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-2563EB?style=flat-square)](https://github.com/TideSparrow/shadowing-english/releases/latest)
+
+Local-first English shadowing app built with Flutter. Import your own videos and subtitles for focused, line-by-line listening and speaking practice—completely offline and private.
+
+→ [Website](https://tidesparrow.github.io/shadowing-english/) · [Download Latest Release](https://github.com/TideSparrow/shadowing-english/releases/latest) · [View Repository](https://github.com/TideSparrow/shadowing-english)
+
+---
+
+### 🗺️ [Tab Flow Map](https://github.com/TideSparrow/TabFlowMap)
+
+[![Stars](https://img.shields.io/github/stars/TideSparrow/TabFlowMap?style=flat-square&color=0EA5E9)](https://github.com/TideSparrow/TabFlowMap/stargazers)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install-16A34A?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/tab-flow-map/jfadmhlfokdegphmiifpeibdkoagffng)
+
+Local-first tab manager and mind map for Chrome & Edge. Automatically connect browser tabs to their sources, visualize research branches in real time, and trace any rabbit hole back to where it started.
+
+→ [Install from Chrome Web Store](https://chromewebstore.google.com/detail/tab-flow-map/jfadmhlfokdegphmiifpeibdkoagffng) · [Manual Install Guide](https://github.com/TideSparrow/TabFlowMap#install) · [View Repository](https://github.com/TideSparrow/TabFlowMap)
+
+---
+
+### 🤖 [Computer Use for DSH](https://github.com/TideSparrow/computer-use-dsh)
+
+[![Stars](https://img.shields.io/github/stars/TideSparrow/computer-use-dsh?style=flat-square&color=0EA5E9)](https://github.com/TideSparrow/computer-use-dsh/stargazers)
+[![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Linux%20%7C%20Windows-7C3AED?style=flat-square)](https://github.com/TideSparrow/computer-use-dsh)
+
+Codex-style cross-platform desktop automation plugin for **DeepSeek Harness (DSH)**—enabling AI agents to capture screenshots, click, type, scroll, and launch applications natively on macOS, Linux, and Windows.
+
+→ [View Repository](https://github.com/TideSparrow/computer-use-dsh)
+
+---
+
+## 🛠️ Core Stack
+
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome%20Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Connect & Support
+
+Have ideas, bug reports, or feature requests? Open an issue in any repository—we read everything.
+
+⭐ *If one of our tools saves you time, consider giving it a Star!*
+
+<img src="https://komarev.com/ghpvc/?username=TideSparrow&color=0EA5E9&style=flat-square&label=Profile+Views" alt="Profile Views" />
+
+</div>
