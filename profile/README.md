@@ -29,7 +29,34 @@
 
 ---
 
-## ✨ What We Build
+## 🌐 Live Web Apps
+
+Try our web products directly in your browser—no installation required.
+
+### 🎹 [Gesture Synth](https://synthgesture.com)
+
+[![Live Site](https://img.shields.io/badge/Try%20Live-synthgesture.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://synthgesture.com)
+[![Category](https://img.shields.io/badge/Webcam%20Hand%20Tracking-Music%20Synth-8B5CF6?style=flat-square)](https://synthgesture.com)
+
+Turn webcam hand gestures into live music control. Upload your own audio, perform with real-time hand tracking, and record & export your performance right in the browser for free.
+
+→ [Open synthgesture.com](https://synthgesture.com)
+
+---
+
+### 🎮 [Browser Game Hub](https://browsergamehub.net)
+
+[![Live Site](https://img.shields.io/badge/Play%20Now-browsergamehub.net-16A34A?style=flat-square&logo=googlechrome&logoColor=white)](https://browsergamehub.net)
+[![Desktop & Android](https://img.shields.io/badge/App-Windows%20%7C%20macOS%20%7C%20Android-2563EB?style=flat-square)](https://github.com/TideSparrow/browser-games-desktop/releases/latest)
+[![Extension](https://img.shields.io/badge/Extension-Chrome%20%7C%20Edge%20%7C%20Firefox-F59E0B?style=flat-square)](https://github.com/TideSparrow/browser-games-extension)
+
+Play free, instant browser games across racing, puzzle, sports, and arcade genres with zero downloads—also available as a lightweight [desktop & Android app](https://github.com/TideSparrow/browser-games-desktop) and [browser extension](https://github.com/TideSparrow/browser-games-extension).
+
+→ [Play on browsergamehub.net](https://browsergamehub.net) · [Desktop App](https://github.com/TideSparrow/browser-games-desktop) · [Browser Extension](https://github.com/TideSparrow/browser-games-extension)
+
+---
+
+## ✨ Open-Source Highlights
 
 ### 🎙️ [Text to Voice Studio](https://github.com/TideSparrow/TextToVoiceStudio)
 
