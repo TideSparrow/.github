@@ -13,6 +13,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,7 +29,7 @@ jobs:
 
       - name: Build and push Gitee org-profile
         env:
-          GIT_SSH_COMMAND: ssh -i ~/.ssh/gitee_sync_key -o IdentitiesOnly=yes
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/gitee_sync_key -o IdentitiesOnly=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o ConnectTimeout=30 -o IPQoS=none
           GITEE_REPO: git@gitee.com:tide-sparrow/org-profile.git
         run: |
           rm -rf /tmp/gitee-org-profile
@@ -38,23 +39,31 @@ jobs:
           python3 - <<'PY'
           import pathlib, re
 
-          readme = pathlib.Path('/tmp/gitee-org-profile/README.md')
-          text = readme.read_text(encoding='utf-8')
+          root = pathlib.Path('/tmp/gitee-org-profile')
+          zh = root / 'README.zh-CN.md'
+          en = root / 'README.md'
+          if zh.exists() and en.exists():
+              (root / 'README.en.md').write_text(en.read_text(encoding='utf-8'), encoding='utf-8')
+              en.write_text(zh.read_text(encoding='utf-8'), encoding='utf-8')
+              zh.unlink()
 
           pattern = re.compile(
               r'(utm_(?:source|medium|campaign|content|term))=([^&\s\)\"\'\>#]+)',
               re.IGNORECASE,
           )
-          text = pattern.sub(
-              lambda m: f"{m.group(1)}={re.sub(r'github', 'gitee', m.group(2), flags=re.IGNORECASE)}",
-              text,
-          )
-          text = text.replace(
-              'src="./assets/',
-              'src="https://gitee.com/tide-sparrow/org-profile/raw/main/assets/',
-          )
-          readme.write_text(text, encoding='utf-8')
-          print('Prepared Gitee org-profile README.md')
+
+          for f in sorted(root.glob('README*.md')):
+              text = f.read_text(encoding='utf-8')
+              text = pattern.sub(
+                  lambda m: f"{m.group(1)}={re.sub(r'github', 'gitee', m.group(2), flags=re.IGNORECASE)}",
+                  text,
+              )
+              text = text.replace(
+                  'src="./assets/',
+                  'src="https://gitee.com/tide-sparrow/org-profile/raw/main/assets/',
+              )
+              f.write_text(text, encoding='utf-8')
+              print(f'Prepared Gitee org-profile {f.name}')
           PY
 
           cd /tmp/gitee-org-profile
@@ -62,6 +71,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "chore(gitee): sync org profile from GitHub .github (${GITHUB_SHA::7})"
+          git commit -m "chore(gitee): sync Chinese org profile from GitHub .github (${GITHUB_SHA::7})"
           git remote add gitee "$GITEE_REPO"
-          git push --force gitee main
+          git push --progress --force gitee main
