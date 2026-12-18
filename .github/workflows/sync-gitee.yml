@@ -1,0 +1,67 @@
+name: Sync Org Profile to Gitee
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: sync-gitee-org-profile
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure SSH for Gitee
+        env:
+          GITEE_SSH_PRIVATE_KEY: ${{ secrets.GITEE_SSH_PRIVATE_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$GITEE_SSH_PRIVATE_KEY" > ~/.ssh/gitee_sync_key
+          chmod 600 ~/.ssh/gitee_sync_key
+          ssh-keyscan -t ed25519,rsa gitee.com >> ~/.ssh/known_hosts
+
+      - name: Build and push Gitee org-profile
+        env:
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/gitee_sync_key -o IdentitiesOnly=yes
+          GITEE_REPO: git@gitee.com:tide-sparrow/org-profile.git
+        run: |
+          rm -rf /tmp/gitee-org-profile
+          mkdir -p /tmp/gitee-org-profile
+          cp -r profile/. /tmp/gitee-org-profile/
+
+          python3 - <<'PY'
+          import pathlib, re
+
+          readme = pathlib.Path('/tmp/gitee-org-profile/README.md')
+          text = readme.read_text(encoding='utf-8')
+
+          pattern = re.compile(
+              r'(utm_(?:source|medium|campaign|content|term))=([^&\s\)\"\'\>#]+)',
+              re.IGNORECASE,
+          )
+          text = pattern.sub(
+              lambda m: f"{m.group(1)}={re.sub(r'github', 'gitee', m.group(2), flags=re.IGNORECASE)}",
+              text,
+          )
+          text = text.replace(
+              'src="./assets/',
+              'src="https://gitee.com/tide-sparrow/org-profile/raw/main/assets/',
+          )
+          readme.write_text(text, encoding='utf-8')
+          print('Prepared Gitee org-profile README.md')
+          PY
+
+          cd /tmp/gitee-org-profile
+          git init -b main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(gitee): sync org profile from GitHub .github (${GITHUB_SHA::7})"
+          git remote add gitee "$GITEE_REPO"
+          git push --force gitee main
