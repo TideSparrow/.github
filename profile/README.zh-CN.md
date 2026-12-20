@@ -45,6 +45,17 @@
 
 ---
 
+### 🧱 [BlockGames](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+[![Live Site](https://img.shields.io/badge/立即游玩-freeblockgames.com-F97316?style=flat-square&logo=googlechrome&logoColor=white)](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+[![Category](https://img.shields.io/badge/免费方块游戏-消除%20%7C%20沙盒%20%7C%20街机-0EA5E9?style=flat-square)](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+打开浏览器即可免费畅玩的精品方块游戏合集，精选消除解谜、流沙下落、打砖块、数字合成与 3D 体素世界，无需下载安装或注册账号。
+
+→ [访问 freeblockgames.com](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+---
+
 ## ✨ 精选开源项目
 
 ### 🎙️ [Text to Voice Studio（文字转语音工坊）](https://github.com/TideSparrow/TextToVoiceStudio)

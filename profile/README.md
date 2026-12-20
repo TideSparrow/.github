@@ -56,6 +56,17 @@ Play free, instant browser games across racing, puzzle, sports, and arcade genre
 
 ---
 
+### 🧱 [BlockGames](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+[![Live Site](https://img.shields.io/badge/Play%20Now-freeblockgames.com-F97316?style=flat-square&logo=googlechrome&logoColor=white)](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+[![Category](https://img.shields.io/badge/Free%20Block%20Games-Puzzle%20%7C%20Voxel%20%7C%20Arcade-0EA5E9?style=flat-square)](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+Play free online block games instantly in your browser—hand-tested block puzzles, falling sand, brick breakers, 2048 merges, and 3D voxel worlds with no download or account required.
+
+→ [Play on freeblockgames.com](https://freeblockgames.com/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+---
+
 ## ✨ Open-Source Highlights
 
 ### 🎙️ [Text to Voice Studio](https://github.com/TideSparrow/TextToVoiceStudio)
