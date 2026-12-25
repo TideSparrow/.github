@@ -67,6 +67,17 @@ Play free online block games instantly in your browser—hand-tested block puzzl
 
 ---
 
+### 🛵 [Delivery Kalesh](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+[![Live Site](https://img.shields.io/badge/Play%20Now-deliverykalesh.online-EF4444?style=flat-square&logo=googlechrome&logoColor=white)](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+[![Category](https://img.shields.io/badge/Online%20Scooter%20Race-PC%20%7C%20Mobile-F59E0B?style=flat-square)](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+Play Delivery Kalesh free in your browser—race friends across Bengaluru, grab the parcel, dodge street traffic, and deliver it first on PC or mobile with no download required.
+
+→ [Play on deliverykalesh.online](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+---
+
 ## ✨ Open-Source Highlights
 
 ### 🎙️ [Text to Voice Studio](https://github.com/TideSparrow/TextToVoiceStudio)

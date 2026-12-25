@@ -56,6 +56,17 @@
 
 ---
 
+### 🛵 [Delivery Kalesh](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+[![Live Site](https://img.shields.io/badge/立即游玩-deliverykalesh.online-EF4444?style=flat-square&logo=googlechrome&logoColor=white)](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+[![Category](https://img.shields.io/badge/在线街头竞速-电脑%20%7C%20手机-F59E0B?style=flat-square)](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+免费在线街头摩托竞速游戏，支持电脑与手机浏览器即开即玩。在班加罗尔街头与好友竞速，抢夺包裹、躲避车流，抢先完成派送，无需下载安装。
+
+→ [访问 deliverykalesh.online](https://deliverykalesh.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+---
+
 ## ✨ 精选开源项目
 
 ### 🎙️ [Text to Voice Studio（文字转语音工坊）](https://github.com/TideSparrow/TextToVoiceStudio)
