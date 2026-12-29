@@ -78,6 +78,17 @@ Play Delivery Kalesh free in your browser—race friends across Bengaluru, grab 
 
 ---
 
+### 🌃 [World Night Ride](https://worldnightride.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+[![Live Site](https://img.shields.io/badge/Play%20Now-worldnightride.online-6366F1?style=flat-square&logo=googlechrome&logoColor=white)](https://worldnightride.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+[![Category](https://img.shields.io/badge/Night%20City%20Drive-7%20Real%20OSM%20Cities-0EA5E9?style=flat-square)](https://worldnightride.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+Play World Night Ride free in your browser—cruise 7 real OpenStreetMap cities at night (Taipei, Hong Kong, Bangkok, Shanghai, Kuala Lumpur, Seoul, and London) with no download required.
+
+→ [Play on worldnightride.online](https://worldnightride.online/?utm_source=github&utm_medium=referral&utm_campaign=tidesparrow-org-profile)
+
+---
+
 ## ✨ Open-Source Highlights
 
 ### 🎙️ [Text to Voice Studio](https://github.com/TideSparrow/TextToVoiceStudio)
