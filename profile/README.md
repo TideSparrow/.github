@@ -137,15 +137,15 @@ Codex-style cross-platform desktop automation plugin for **DeepSeek Harness (DSH
 
 ---
 
-### ⚡ [Workflow Live](https://github.com/TideSparrow/workflow-live)
+### ⚡ [Antigravity Workflow Live](https://github.com/TideSparrow/antigravity-workflow-live)
 
-[![Stars](https://img.shields.io/github/stars/TideSparrow/workflow-live?style=flat-square&color=0EA5E9)](https://github.com/TideSparrow/workflow-live/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](https://github.com/TideSparrow/workflow-live/blob/main/LICENSE)
-[![Platform](https://img.shields.io/badge/Antigravity-MCP%20App%20Plugin-4F46E5?style=flat-square)](https://github.com/TideSparrow/workflow-live)
+[![Stars](https://img.shields.io/github/stars/TideSparrow/antigravity-workflow-live?style=flat-square&color=0EA5E9)](https://github.com/TideSparrow/antigravity-workflow-live/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](https://github.com/TideSparrow/antigravity-workflow-live/blob/main/LICENSE)
+[![Platform](https://img.shields.io/badge/Antigravity-MCP%20App%20Plugin-4F46E5?style=flat-square)](https://github.com/TideSparrow/antigravity-workflow-live)
 
 Local-first real-time visual workflow graph plugin for **Antigravity**. Watch every step of a Skill or multi-step agent task light up in a colorful semantic DAG canvas, expand right-side child tool branches to inspect file edits and commands, switch live sessions with a 4-edge magnetic bubble dock, and replay full execution history.
 
-→ [Quick Install](https://github.com/TideSparrow/workflow-live#quick-install) · [中文文档](https://github.com/TideSparrow/workflow-live/blob/main/README.md) · [View Repository](https://github.com/TideSparrow/workflow-live)
+→ [Quick Install](https://github.com/TideSparrow/antigravity-workflow-live#quick-install) · [中文文档](https://github.com/TideSparrow/antigravity-workflow-live/blob/main/README_ZH.md) · [View Repository](https://github.com/TideSparrow/antigravity-workflow-live)
 
 ---
 
